@@ -15,5 +15,27 @@
         <a href="#" class="day-link">Day 1: Landing Page (Live)</a>
         <a href="#" class="day-link" style="opacity: 0.5;">Day 2: Coming Soon...</a>
     </div>
+    <div class="card active">
+    <h3>Daily Motivation</h3>
+    <p id="quote-text">"Click the button for inspiration!"</p>
+    <button onclick="generateQuote()">New Quote</button>
+</div>
+function generateQuote() {
+    const quotes = [
+        "The best way to predict the future is to create it.",
+        "Code is like humor. When you have to explain it, it’s bad.",
+        "Small steps every day lead to big results.",
+        "Don't stop until you're proud.",
+        "Hello 2026, I am ready for you!"
+    ];
+
+    // Pick a random number based on the list length
+    const randomIndex = Math.floor(Math.random() * quotes.length);
+    
+    // Update the HTML text
+    document.getElementById('quote-text').innerText = quotes[randomIndex];
+}
+    
 </body>
+
 </html>
